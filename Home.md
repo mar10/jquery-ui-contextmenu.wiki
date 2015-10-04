@@ -2,7 +2,7 @@
 
 > A jQuery plugin that provides a context menu (based on the standard [jQueryUI menu] widget).
 
-[ ![sample](https://github.com/mar10/jquery-ui-contextmenu/demo/teaser.png?raw=true) ](http://wwwendt.de/tech/demo/jquery-contextmenu/demo/ "Live demo")
+[ ![sample](/mar10/jquery-ui-contextmenu/blob/master/demo/teaser.png?raw=true) ](http://wwwendt.de/tech/demo/jquery-contextmenu/demo/ "Live demo")
 
 First, include dependencies:
 

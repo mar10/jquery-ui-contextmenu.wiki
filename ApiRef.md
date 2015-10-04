@@ -138,6 +138,9 @@ The following options are available:
 
 ### Menu Entry Properties
 
+Menu entries are defined as a (nested) list of options inside the global `menu`
+option:
+
 ```js
 $("#container").contextmenu({
   delegate: ".hasmenu",
@@ -207,13 +210,14 @@ Following a list of available properties per menu entry:
 
 ### Methods
 
-Methods may be called like so:
-`$(SELECTOR).contextmenu(METHOD, <args>)`
+Methods may be called like so: `$(SELECTOR).contextmenu(METHOD, <args>)`
 
 For example:
 ```js
 $(document).contextmenu("enableEntry", "paste", false);
 ```
+
+Following a list of available methods:
 
 <dl>
 <dt>close()</dt>
@@ -262,11 +266,15 @@ $(document).contextmenu("enableEntry", "paste", false);
 
 ### Events
 
-jquery-contextmenu exposes events from [jQueryUI menu]: `blur`, `create`, `focus`, `select`.
+A few new events are triggered by jquery-contextmenu.
+
+In addition, jquery-contextmenu exposes events from original [jQueryUI menu] plugin
+(`blur`, `create`, `focus`, `select`).<br>
 However, since the `event.target` parameter contains the menu item, we additionally pass the element 
 that was right-clicked as `ui.target`.
 
 Events may be handled by passing a handler callback option:
+
 ```js
 $("#container").contextmenu({
     [...]
@@ -282,6 +290,8 @@ $("#container").bind("contextmenuselect", function(event, ui) {
     alert("select " + ui.cmd + " on " + ui.target.text());
 });
 ```
+
+Following a list of available events:
 
 <dl>
 <dt>beforeOpen(event, ui)</dt>
