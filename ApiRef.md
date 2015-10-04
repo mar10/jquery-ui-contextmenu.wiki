@@ -1,7 +1,7 @@
 ## jquery.ui-contextmenu - API documentation
 
   * [Options](#options)
-  * [Menu Entry Properties](#menu_entry_properties)
+  * [Menu Entry Properties](#menu-entry-properties)
   * [Methods](#methods)
   * [Events](#events)
 
@@ -138,6 +138,7 @@ The following options are available:
 
 ### Menu Entry Properties
 
+```js
 $("#container").contextmenu({
   delegate: ".hasmenu",
   menu: [
@@ -205,6 +206,14 @@ Following a list of available properties per menu entry:
 
 
 ### Methods
+
+Methods may be called like so:
+`$(SELECTOR).contextmenu(METHOD, <args>)`
+
+For example:
+```js
+$(document).contextmenu("enableEntry", "paste", false);
+```
 
 <dl>
 <dt>close()</dt>
