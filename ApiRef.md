@@ -1,9 +1,9 @@
-## API documentation
+## jquery.ui-contextmenu - API documentation
 
-  * [Options](#Options)
-  * [Menu Entry Properties](#Menu_Entry_Properties)
-  * [Methods](#Methods)
-  * [Events](#Events)
+  * [Options](#options)
+  * [Menu Entry Properties](#menu_entry_properties)
+  * [Methods](#methods)
+  * [Events](#events)
 
 
 -------
@@ -13,6 +13,7 @@
 
 The context menu is initialized with an options hash like so:
 
+```js
 $("#container").contextmenu({
   // Options:
   delegate: ".hasmenu",

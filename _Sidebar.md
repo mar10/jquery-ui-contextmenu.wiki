@@ -1,6 +1,6 @@
 **Index**
 
-* [[Tutorial]]
+* [Tutorial](https://github.com/mar10/jquery-ui-contextmenu/wiki)
 * [Online Demo ^](http://wwwendt.de/tech/demo/jquery-contextmenu/demo/)
 * [[API Reference|ApiRef]]
 * [Change Log](https://github.com/mar10/jquery-ui-contextmenu/blob/master/CHANGELOG.md)
