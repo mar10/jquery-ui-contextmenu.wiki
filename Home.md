@@ -2,7 +2,7 @@
 
 > A jQuery plugin that provides a context menu (based on the standard [jQueryUI menu] widget).
 
-[ ![sample](demo/teaser.png?raw=true) ](http://wwwendt.de/tech/demo/jquery-contextmenu/demo/ "Live demo")
+[ ![sample](https://github.com/mar10/jquery-ui-contextmenu/demo/teaser.png?raw=true) ](http://wwwendt.de/tech/demo/jquery-contextmenu/demo/ "Live demo")
 
 First, include dependencies:
 
@@ -52,7 +52,7 @@ $("#container").contextmenu({
 ```
 
 See the API Docs for a 
-[list of options](https://github.com/mar10/jquery-ui-contextmenu/wiki/Tutorial#Options).
+[list of options](https://github.com/mar10/jquery-ui-contextmenu/wiki/ApiRef#options).
 
 The `delegate` option defines a CSS selector, which is evaluated for all
 elements inside the context element (`#container` in our example).<br>
@@ -69,7 +69,7 @@ See the *Howto* below for a solution to this problem.
 
 The `menu` options may contain a (nested) array of entry definitions.<br>
 See the API Docs for a 
-[list of menu entry options](https://github.com/mar10/jquery-ui-contextmenu/wiki/Tutorial#Menu_Entry_Properties).
+[list of menu entry options](https://github.com/mar10/jquery-ui-contextmenu/wiki/ApiRef#menu_entry_properties).
 
 Instead of handling all menu commands in the `select` event, it is also possible
 to attach callbacks directly to menu entries:
@@ -169,8 +169,8 @@ $(document).contextmenu({
 ```
 
 See the API Docs for a 
-[list of methods](https://github.com/mar10/jquery-ui-contextmenu/wiki/Tutorial#Methods)
-and a [list of events](https://github.com/mar10/jquery-ui-contextmenu/wiki/Tutorial#Events).
+[list of methods](https://github.com/mar10/jquery-ui-contextmenu/wiki/ApiRef#methods)
+and a [list of events](https://github.com/mar10/jquery-ui-contextmenu/wiki/ApiRef#events).
 
 
 # Tips and Tricks
