@@ -267,7 +267,7 @@ Another call to `$(document).contextmenu({...})` would destroy the previous
 instance, because the [jQuery Widget Factory](https://learn.jquery.com/jquery-ui/widget-factory/)
 only allows one instance per element.
 
-The soulution is to create new widget with another name but identical functionality:
+The solution is to create new widget with another name but identical functionality:
 
 ```js
 // 1. Create and register another widget that inherits directly from 
