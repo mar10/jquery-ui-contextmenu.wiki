@@ -7,4 +7,4 @@
 * [License](https://raw.githubusercontent.com/mar10/jquery-ui-contextmenu/master/LICENSE.txt)
 * [Project Home ^](https://github.com/mar10/jquery-ui-contextmenu/)
 * [jsFiddle ^](http://jsfiddle.net/mar10/6o3u8a88/)
-* [Plunkr ^](http://plnkr.co/edit/Bbcoqy?p=preview)
+* [Plunker ^](http://plnkr.co/edit/Bbcoqy?p=preview)
