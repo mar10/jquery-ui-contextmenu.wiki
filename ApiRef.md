@@ -191,6 +191,13 @@ Following a list of available properties per menu entry:
     Type: <code>Boolean</code>, default: <code>false</code><br>
     Pass <i>true</i> to disable the entry.
 </dd>
+<dt>isHeader</dt>
+<dd>
+    Type: <code>Boolean</code>, default: <code>false</code><br>
+    The entry will be displayed as a category header, i.e. styled with the
+    `.ui-widget-header` class and not selectable.<br>
+    NOTE: requires jQuery UI 1.11+
+</dd>
 <dt>title</dt>
 <dd>
     Type: <code>String</code>, default: <code>""</code><br>
