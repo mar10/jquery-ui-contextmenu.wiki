@@ -122,7 +122,7 @@ see [jQueryUI menu] for details:
 items is required:
 ```html
 <ul id="options" class="ui-helper-hidden">
-    <li data-command="copy"><a href="#"><div><span class="ui-icon ui-icon-copy"></span>Copy</div></li>
+    <li data-command="copy"><div><span class="ui-icon ui-icon-copy"></span>Copy</div></li>
     ...
 </ul>
 ```
