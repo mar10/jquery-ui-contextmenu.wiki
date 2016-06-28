@@ -293,7 +293,7 @@ $("#container").contextmenu({
 
 Alternatively a handler may be bound, so this is equivalent:
 ```js
-$("#container").bind("contextmenuselect", function(event, ui) {
+$("#container").on("contextmenuselect", function(event, ui) {
     alert("select " + ui.cmd + " on " + ui.target.text());
 });
 ```
