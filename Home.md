@@ -118,6 +118,15 @@ see [jQueryUI menu] for details:
 </ul>
 ```
 
+**Note:** starting with jQuery UI 1.12 the use of wrappers (`<div>`) in menu 
+items is required:
+```html
+<ul id="options" class="ui-helper-hidden">
+    <li data-command="copy"><a href="#"><div><span class="ui-icon ui-icon-copy"></span>Copy</div></li>
+    ...
+</ul>
+```
+
 **Note:** until and including jQuery UI 1.10 the use of anchors (`<a>`) in menu 
 items was required:
 ```html
