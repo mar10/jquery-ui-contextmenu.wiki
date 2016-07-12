@@ -248,10 +248,11 @@ Following a list of available methods:
 <dt>open(targetOrEvent[, extraData])</dt>
 <dd>
     Open context menu on a specific target.<br>
-    `targetOrEvent` may either be a target element (jQuery object) or a mouse event.
+    `targetOrEvent` may either be a target element (jQuery object) or a mouse event.<br>
     <b>Note:</b> the target object must match the options.delegate filter.<br>
     Call like <code>$(...).contextmenu("open", $(target)[, extraData]);</code>.
-    Optional `extraData` will be available in event handlers as <code>ui.extraData</code>.
+    Optional `extraData` will be available in event handlers as <code>ui.extraData</code>.<br>
+    See also <a href="https://github.com/mar10/jquery-ui-contextmenu/<wiki id="howto-trigger-the-menu-on-custom-events"></wiki>">the wiki</a>.
 </dd>
 <dt>replaceMenu(menu)</dt>
 <dd>
