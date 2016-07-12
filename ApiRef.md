@@ -252,7 +252,7 @@ Following a list of available methods:
     <b>Note:</b> the target object must match the options.delegate filter.<br>
     Call like <code>$(...).contextmenu("open", $(target)[, extraData]);</code>.
     Optional `extraData` will be available in event handlers as <code>ui.extraData</code>.<br>
-    See also <a href="https://github.com/mar10/jquery-ui-contextmenu/<wiki id="howto-trigger-the-menu-on-custom-events"></wiki>">the wiki</a>.
+    See also <a href="https://github.com/mar10/jquery-ui-contextmenu/wiki#howto-trigger-the-menu-on-custom-events">the wiki</a>.
 </dd>
 <dt>replaceMenu(menu)</dt>
 <dd>
