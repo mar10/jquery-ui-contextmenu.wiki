@@ -245,9 +245,11 @@ Following a list of available methods:
 <dd>
     Return true if popup is visible.
 </dd>
-<dt>open(target[, extraData])</dt>
+<dt>open(targetOrEvent[, extraData])</dt>
 <dd>
-    Open context menu on a specific target (target (as a jQuery object) must match the options.delegate filter).<br>
+    Open context menu on a specific target.<br>
+    `targetOrEvent` may either be a target element (jQuery object) or a mouse event.
+    <b>Note:</b> the target object must match the options.delegate filter.<br>
     Call like <code>$(...).contextmenu("open", $(target)[, extraData]);</code>.
     Optional `extraData` will be available in event handlers as <code>ui.extraData</code>.
 </dd>
