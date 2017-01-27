@@ -10,8 +10,9 @@ First, include dependencies:
 * jQuery UI 1.9+ (at least core, widget, menu), 1.11+ recommended
 * One of the ThemeRoller CSS themes or a custom one
 * jquery.ui-contextmenu.js (also available as CDN on 
-  [jsdelivr](http://www.jsdelivr.com/#!jquery.ui-contextmenu)
-  or [cdnjs](https://cdnjs.com/libraries/jquery.ui-contextmenu))
+  [jsdelivr](http://www.jsdelivr.com/#!jquery.ui-contextmenu),
+  [cdnjs](https://cdnjs.com/libraries/jquery.ui-contextmenu)), or
+  [UNPKG](https://unpkg.com/ui-contextmenu/jquery.ui-contextmenu.min.js)
 
 ```html
 <head>
