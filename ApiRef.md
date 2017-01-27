@@ -202,7 +202,9 @@ Following a list of available properties per menu entry:
 <dd>
     Type: <code>String</code>, default: <code>""</code><br>
     The displayed name of the menu entry. Use dashes (<code>"---"</code>) to 
-    define a separator.
+    define a separator.<br>
+    Note that `title` may contain html markup, so make sure to escape external 
+    strings correctly.
 </dd>
 <dt>uiIcon</dt>
 <dd>
@@ -264,7 +266,11 @@ Following a list of available methods:
 <dd>
     Redefine menu entry (title or all of it).<br>
     `data` may be a title string or a menu definition object.<br>
-    Call like <code>$(...).contextmenu("setEntry", "paste", "Paste link");</code>.
+    Call like <code>$(...).contextmenu("setEntry", "paste", "Paste link");</code> or <br>
+    <code>$(...).contextmenu("setEntry", "paste", {title: "Paste link", uiIcon: "ui-icon-copy" });</code>.
+    <br>
+    Note that `title` may contain html markup, so make sure to escape external 
+    strings correctly.
 </dd>
 <dt>showEntry(cmd, flag)</dt>
 <dd>
