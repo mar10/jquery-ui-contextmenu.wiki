@@ -321,7 +321,7 @@ Following a list of available events:
 <dd>
     Triggered when the menu loses focus (original jQuery UI Menu event).
 </dd>
-<dt>close(event)</dt>
+<dt>close(event, ui)</dt>
 <dd>
     Triggered when the menu is closed.
 </dd>
@@ -337,7 +337,7 @@ Following a list of available events:
 <dd>
     Triggered when a menu gains focus or when any menu item is activated (original jQuery UI Menu event).
 </dd>
-<dt>open(event)</dt>
+<dt>open(event, ui)</dt>
 <dd>
     Triggered when the menu is opened.
 </dd>
