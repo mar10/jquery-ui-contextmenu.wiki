@@ -237,7 +237,18 @@ $(document).contextmenu({
     },
     ...
     beforeOpen: function(event, ui) {
+        // We can access extra data that was passed to the `.open()` command.
         if ( ui.extraData.foo === "bar" ) { ... }
+
+        // ui.extraData is maintained throughout the event sequence,
+        // so we can pass custom data on...
+        ui.extraData.helloFromBO = true;
+    },
+    open: function(event, ui) {
+        // ... ui.extraData.helloFromBO is true here
+    },
+    select: function(event, ui) {
+        // ... ui.extraData.helloFromBO is true here
     },
 ```
 
