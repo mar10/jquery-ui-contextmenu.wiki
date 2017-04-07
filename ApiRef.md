@@ -55,8 +55,10 @@ The following options are available:
 </dd>
 <dt>delegate</dt>
 <dd>
-    Type: <code>String</code><br>
-    A selector to filter the elements that trigger the context menu.    
+    Type: <code>String</code>, <b>mandatory</b><br>
+    A selector to filter the elements that trigger the context menu.<br>
+    Examples:<br>
+    <code>".has-menu"</code>, <code>"span.my-element,div.my-container"</code>, 
 </dd>
 <dt>hide</dt>
 <dd>
@@ -104,7 +106,9 @@ The following options are available:
 <dd>
     Type: <code>Boolean</code>, default: <code>false</code><br>
     Prevent accidental text selection of potential menu targets on doubleclick 
-    or drag.
+    or drag.<br>
+    This option dynamically creates <code>user-select: none</code> CSS rules for the selector that was 
+    passed as <code>delegate</code> option.
 </dd>
 <dt>show</dt>
 <dd>
