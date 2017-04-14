@@ -53,6 +53,12 @@ The following options are available:
     normally triggered by a  mouse rightclick.<br>
     The menu can still be opened by calling the `open()` method.
 </dd>
+<dt>closeOnWindowBlur</dt>
+<dd>
+    Type: <code>Boolean</code>, 
+    default: <code>true</code><br>
+    Close menu when window loses focus, e.g. the user click into another frame.
+</dd>
 <dt>delegate</dt>
 <dd>
     Type: <code>String</code>, <b>mandatory</b><br>
@@ -125,12 +131,6 @@ The following options are available:
     which is especially useful for touch devices (but may require external 
     plugins to generate <code>taphold</code> events).
 </dd>
-<dt>tooltip</dt>
-<dd>
-    Type: <code>String</code>, optional<br>
-    Add a <code>title</code> attribute to the menu markup, which will be displayed
-    as tooltip by most browser (or external plugins).
-</dd>
 <dt>uiMenuOptions</dt>
 <dd>
     Type: <code>Object</code>, default: <code>{}</code><br>
@@ -168,7 +168,8 @@ Following a list of available properties per menu entry:
 <dt>action</dt>
 <dd>
     Type: <code>Function</code>, default: n.a.<br>
-    Optional callback that will be executed when the entry is selected.
+    Optional callback that will be executed when the entry is selected.<br>
+    This is an alternative to implementing the `select` event handler.
 </dd>
 <dt>addClass</dt>
 <dd>
@@ -215,6 +216,12 @@ Following a list of available properties per menu entry:
     If a <code>function(event, ui)</code> is passed, it will be called on every
     menu open. The returned string or object value will be used with 
     <code>setEntry()</code>.
+</dd>
+<dt>tooltip</dt>
+<dd>
+    Type: <code>String | Function</code>, optional<br>
+    Add a <code>title</code> attribute to the menu markup, which will be displayed
+    as tooltip by most browser (or external plugins).
 </dd>
 <dt>uiIcon</dt>
 <dd>
