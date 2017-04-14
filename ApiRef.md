@@ -192,8 +192,11 @@ Following a list of available properties per menu entry:
 </dd>
 <dt>disabled</dt>
 <dd>
-    Type: <code>Boolean</code>, default: <code>false</code><br>
-    Pass <i>true</i> to disable the entry.
+    Type: <code>Boolean | Function</code>, default: <code>false</code><br>
+    Pass <i>true</i> to disable the entry.<br>
+    If a <code>function(event, ui)</code> is passed, it will be called on every
+    menu open. Return values are <i>true</i>, <i>false</i>, or <i>"hide"</i>, so
+    it can also be used to temprarily remove entries from the menu.
 </dd>
 <dt>isHeader</dt>
 <dd>
@@ -204,11 +207,14 @@ Following a list of available properties per menu entry:
 </dd>
 <dt>title</dt>
 <dd>
-    Type: <code>String</code>, default: <code>""</code><br>
+    Type: <code>String | Function</code>, default: <code>""</code><br>
     The displayed name of the menu entry. Use dashes (<code>"---"</code>) to 
     define a separator.<br>
     Note that `title` may contain html markup, so make sure to escape external 
-    strings correctly.
+    strings correctly.<br>
+    If a <code>function(event, ui)</code> is passed, it will be called on every
+    menu open. The returned string or object value will be used with 
+    <code>setEntry()</code>.
 </dd>
 <dt>uiIcon</dt>
 <dd>

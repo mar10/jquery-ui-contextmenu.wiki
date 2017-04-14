@@ -16,11 +16,11 @@ First, include dependencies:
 
 ```html
 <head>
-    <link href="//code.jquery.com/ui/1.11.4/themes/smoothness/jquery-ui.css" 
-        type="text/css" rel="stylesheet" />
-    <script src="//code.jquery.com/jquery-1.11.3.min.js" type="text/javascript"></script>
-    <script src="//code.jquery.com/ui/1.11.4/jquery-ui.min.js" type="text/javascript"></script>
-    <script src="assets/jquery.ui-contextmenu.min.js" type="text/javascript"></script>
+    <link href="//code.jquery.com/ui/1.12.1/themes/base/jquery-ui.css" 
+        rel="stylesheet" />
+    <script src="//code.jquery.com/jquery-3.2.1.min.js"></script>
+    <script src="//code.jquery.com/ui/1.12.1/jquery-ui.min.js"></script>
+    <script src="assets/jquery.ui-contextmenu.min.js"></script>
 ```
 
 Assume we have some HTML elements that we want to attach a popup menu to:
@@ -42,7 +42,7 @@ $("#container").contextmenu({
     {title: "Copy", cmd: "copy", uiIcon: "ui-icon-copy"},
     {title: "----"},
     {title: "More", children: [
-      {title: "Sub 1", cmd: "sub1"},
+      {title: "Sub 1", cmd: "sub1", disabled: true},
       {title: "Sub 2", cmd: "sub1"}
       ]}
     ],
@@ -177,6 +177,24 @@ $(document).contextmenu({
     ...
 });
 ```
+
+Starting with v1.17 there is an alternative way to modify the entry status using
+callbacks.  
+The `disabled` and `title` options accept a function that will be called when
+the menu is opened:
+
+```js
+$(document).contextmenu({
+    ...
+    menu: [
+        {title: "Paste", cmd: "paste", uiIcon: "ui-icon-clipboard",
+            disabled: function(event, ui) {
+                // return `true` to disable, `"hide"` to remove entry:
+                return clipboardEmpty ? true : false;
+            } },
+        ...
+```
+
 
 See the API Docs for a 
 [list of methods](/mar10/jquery-ui-contextmenu/wiki/ApiRef#methods)
