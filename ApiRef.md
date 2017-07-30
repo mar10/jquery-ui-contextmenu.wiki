@@ -199,6 +199,12 @@ Following a list of available properties per menu entry:
     menu open. Return values are <i>true</i>, <i>false</i>, or <i>"hide"</i>, so
     it can also be used to temprarily remove entries from the menu.
 </dd>
+<dt>hide</dt>
+<dd>
+    Type: <code>Boolean</code>, default: <code>false</code><br>
+    Pass <i>true</i> to hide the entry.<br>
+    <b>Note:</b> this property is only evaluated by <code>updateEntry()</code>.
+</dd>
 <dt>isHeader</dt>
 <dd>
     Type: <code>Boolean</code>, default: <code>false</code><br>
@@ -211,8 +217,8 @@ Following a list of available properties per menu entry:
     Type: <code>String | Function</code>, default: <code>""</code><br>
     The displayed name of the menu entry. Use dashes (<code>"---"</code>) to 
     define a separator.<br>
-    Note that `title` may contain html markup, so make sure to escape external 
-    strings correctly.<br>
+    Note that `title` may contain html markup, so <b>make sure to escape external 
+    strings correctly!</b><br>
     If a <code>function(event, ui)</code> is passed, it will be called on every
     menu open. The returned string or object value will be used with 
     <code>setEntry()</code>.
@@ -256,6 +262,19 @@ Following a list of available methods:
     Enable or disable the entry. `flag` defaults to `true`<br>
     Call like <code>$(...).contextmenu("enableEntry", "paste", false);</code>.
 </dd>
+<dt>getEntry(cmd)</dt>
+<dd>
+    Return the jQuery object for the menu entry's <code>&lt;li&gt;</code> element.
+    It contains the wrapper and potentially a nested <code>&lt;ul&gt;</code>
+    element.
+</dd>
+<dt>getEntryWrapper(cmd)</dt>
+<dd>
+    Return the jQuery object for the menu entry's wrapper element that contains
+    title and icons.<br>
+    For jQuery UI 1.12 this is a <code>&lt;div&gt;</code> tag inside the element's
+    <code>&lt;li&gt;</code>, but the markup is different for jQuery UI 1.10 and 1.11.
+</dd>
 <dt>getMenu()</dt>
 <dd>
     Return the jQuery object for the menu's <code>UL</code> element.
@@ -281,18 +300,40 @@ Following a list of available methods:
 </dd>
 <dt>setEntry(cmd, data)</dt>
 <dd>
-    Redefine menu entry (title or all of it).<br>
-    `data` may be a title string or a menu definition object.<br>
-    Call like <code>$(...).contextmenu("setEntry", "paste", "Paste link");</code> or <br>
-    <code>$(...).contextmenu("setEntry", "paste", {title: "Paste link", uiIcon: "ui-icon-copy" });</code>.
+    Redefine menu entry completely.<br>
+    Call like <code>$(...).contextmenu("setEntry", "paste", {title: "Paste link", uiIcon: "ui-icon-copy" });</code>.
     <br>
-    Note that `title` may contain html markup, so make sure to escape external 
-    strings correctly.
+    Note: in version 1.x this method </b>
+    <br>
+    Note that `title` may contain html markup, so <b>make sure to escape external 
+    strings correctly!</b>
+</dd>
+<dt>setIcon(cmd, icon)</dt>
+<dd>
+    A shortcut for <code>updateEntry(cmd, {uiIcon: icon})</code>.
+</dd>
+<dt>setTitle(cmd, title)</dt>
+<dd>
+    A shortcut for <code>updateEntry(cmd, {title: title})</code>.
+    <br>
+    Note that `title` may contain html markup, so <b>make sure to escape external 
+    strings correctly!</b>
 </dd>
 <dt>showEntry(cmd, flag)</dt>
 <dd>
     Show or hide the entry. `flag` defaults to `true`<br>
     Call like <code>$(...).contextmenu("showEntry", "paste", false);</code>.
+</dd>
+<dt>updateEntry(cmd, data)</dt>
+<dd>
+    Adjust the menu entry's properties.<br>
+    Unlike <code>setEntry()</code>, this methode will leave properties untouched
+    that are not listed in <code>data</code>.
+    Pass `null` values to remove a property.<br>
+    Call like <code>$(...).contextmenu("updateEntry", "paste", {title: "Paste 'xxx' to 'yyy'"});</code>.
+    <br>
+    Note that `title` may contain html markup, so <b>make sure to escape external 
+    strings correctly!</b>
 </dd>
 </dl>
 
