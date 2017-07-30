@@ -174,9 +174,10 @@ Following a list of available properties per menu entry:
 <dt>addClass</dt>
 <dd>
     Type: <code>String</code>, default: <code>""</code><br>
-    Additional class name(s) to be added to the entries &lt;li> element.
+    Additional class name(s) to be added to the entry's &lt;li> element.
     Separate multiple class names with a space.<br>
-    Custom CSS may be applied like <code>.ui-menu .my-class { color: red; }</code>.
+    Custom CSS may be applied like <code>.ui-menu .my-class { color: red; }</code>.<br>
+    (See also <code>setClass</code>.)
 </dd>
 <dt>cmd</dt>
 <dd>
@@ -211,6 +212,13 @@ Following a list of available properties per menu entry:
     The entry will be displayed as a category header, i.e. styled with the
     `.ui-widget-header` class and not selectable.<br>
     NOTE: requires jQuery UI 1.11+
+</dd>
+<dt>setClass</dt>
+<dd>
+    Type: <code>String</code>, default: <code>""</code><br>
+    This option is only available for <code>updateEntry()</code>.<br>
+    Unlike <code>addClass</code>, existing previous custom classes are removed
+    before new classes are added.
 </dd>
 <dt>title</dt>
 <dd>
