@@ -47,7 +47,7 @@ The following options are available:
 </dd>
 <dt>appendTo</dt>
 <dd>
-    Type: <code>String | jQuery | Element</code>, 
+    Type: <code>String | jQuery | Element</code>,
     default: <code>"body"</code><br>
     Parent element for generated <code>&lt;ul></code> markup.
 </dd>
@@ -91,8 +91,7 @@ The following options are available:
     Type: <code>Object[] | String | jQuery</code><br>
     jQuery object or selector of HTML markup that
     defines the context menu structure (see
-    <a href="http://jqueryui.com/menu/">jQueryUI menu</a> for details).
-
+    <a href="http://jqueryui.com/menu/">jQueryUI menu</a> for details).<br>
     If an array of objects is passed, it will be used to generate
     such markup on the fly.
 </dd>
