@@ -35,19 +35,25 @@ The following options are available:
 <dl>
 <dt>addClass</dt>
 <dd>
-    Type: <code>String</code>, 
+    Type: <code>String</code>,
     default: <code>"ui-contextmenu"</code><br>
     This class is added to the outer ul element.
 </dd>
 <dt>autoFocus</dt>
 <dd>
-    Type: <code>Boolean</code>, 
+    Type: <code>Boolean</code>,
     default: <code>false</code><br>
     Set keyboard focus to first menu entry on open.
 </dd>
+<dt>appendTo</dt>
+<dd>
+    Type: <code>String | jQuery | Element</code>, 
+    default: <code>"body"</code><br>
+    Parent element for generated <code>&lt;ul></code> markup.
+</dd>
 <dt>autoTrigger</dt>
 <dd>
-    Type: <code>Boolean</code>, 
+    Type: <code>Boolean</code>,
     default: <code>true</code><br>
     Set `false` to prevent opening on a browser's `contextmenu` event, which is
     normally triggered by a  mouse rightclick.<br>
@@ -55,7 +61,7 @@ The following options are available:
 </dd>
 <dt>closeOnWindowBlur</dt>
 <dd>
-    Type: <code>Boolean</code>, 
+    Type: <code>Boolean</code>,
     default: <code>true</code><br>
     Close menu when window loses focus, e.g. the user click into another frame.
 </dd>
@@ -64,27 +70,27 @@ The following options are available:
     Type: <code>String</code>, <b>mandatory</b><br>
     A selector to filter the elements that trigger the context menu.<br>
     Examples:<br>
-    <code>".has-menu"</code>, <code>"span.my-element,div.my-container"</code>, 
+    <code>".has-menu"</code>, <code>"span.my-element,div.my-container"</code>,
 </dd>
 <dt>hide</dt>
 <dd>
-    Type: <code> Boolean | Number | String | Object</code>, 
+    Type: <code> Boolean | Number | String | Object</code>,
     default: <code>{ effect: "fadeOut", duration: "fast" }</code><br>
     Effect applied when hiding the popup.<br>
-    See <a href="http://api.jqueryui.com/jQuery.widget/#option-show">sample</a> 
+    See <a href="http://api.jqueryui.com/jQuery.widget/#option-show">sample</a>
     for possible option values.
 </dd>
 <dt>ignoreParentSelect</dt>
 <dd>
     Type: <code>Boolean</code>, default: <code>true</code><br>
-    If <code>true</code>, a click on a menu item that contains a sub-menu, will 
+    If <code>true</code>, a click on a menu item that contains a sub-menu, will
     <em>not</em> trigger the <code>select</code> event.
 </dd>
 <dt>menu</dt>
 <dd>
     Type: <code>Object[] | String | jQuery</code><br>
-    jQuery object or selector of HTML markup that 
-    defines the context menu structure (see 
+    jQuery object or selector of HTML markup that
+    defines the context menu structure (see
     <a href="http://jqueryui.com/menu/">jQueryUI menu</a> for details).
 
     If an array of objects is passed, it will be used to generate
@@ -105,30 +111,30 @@ The following options are available:
 <dt>preventContextMenuForPopup</dt>
 <dd>
     Type: <code>Boolean</code>, default: <code>false</code><br>
-    Prevent that a right click inside an open popup menu will open the browser's 
+    Prevent that a right click inside an open popup menu will open the browser's
     system context menu.
 </dd>
 <dt>preventSelect</dt>
 <dd>
     Type: <code>Boolean</code>, default: <code>false</code><br>
-    Prevent accidental text selection of potential menu targets on doubleclick 
+    Prevent accidental text selection of potential menu targets on doubleclick
     or drag.<br>
-    This option dynamically creates <code>user-select: none</code> CSS rules for the selector that was 
+    This option dynamically creates <code>user-select: none</code> CSS rules for the selector that was
     passed as <code>delegate</code> option.
 </dd>
 <dt>show</dt>
 <dd>
-    Type: <code> Boolean | Number | String | Object</code>, 
+    Type: <code> Boolean | Number | String | Object</code>,
     default: <code>{ effect: "slideDown", duration: "fast"}</code><br>
     Effect applied when showing the popup.<br>
-    See <a href="http://api.jqueryui.com/jQuery.widget/#option-show">sample</a> 
+    See <a href="http://api.jqueryui.com/jQuery.widget/#option-show">sample</a>
     for possible option values.
 </dd>
 <dt>taphold</dt>
 <dd>
     Type: <code>Boolean</code>, default: <code>false</code><br>
-    Open menu on <a href="http://api.jquerymobile.com/taphold/">taphold events</a>, 
-    which is especially useful for touch devices (but may require external 
+    Open menu on <a href="http://api.jquerymobile.com/taphold/">taphold events</a>,
+    which is especially useful for touch devices (but may require external
     plugins to generate <code>taphold</code> events).
 </dd>
 <dt>uiMenuOptions</dt>
@@ -188,7 +194,7 @@ Following a list of available properties per menu entry:
 <dt>data</dt>
 <dd>
     Type: <code>Object</code>, default: <code>{}</code><br>
-    Optional hash of additional properties that will be added to the entry's 
+    Optional hash of additional properties that will be added to the entry's
     <i>data</i> attribute.<br>
     It can later be accessed in the <i>select</i> event as <code>ui.item.data()</code>.
 </dd>
@@ -223,12 +229,12 @@ Following a list of available properties per menu entry:
 <dt>title</dt>
 <dd>
     Type: <code>String | Function</code>, default: <code>""</code><br>
-    The displayed name of the menu entry. Use dashes (<code>"---"</code>) to 
+    The displayed name of the menu entry. Use dashes (<code>"---"</code>) to
     define a separator.<br>
-    Note that `title` may contain html markup, so <b>make sure to escape external 
+    Note that `title` may contain html markup, so <b>make sure to escape external
     strings correctly!</b><br>
     If a <code>function(event, ui)</code> is passed, it will be called on every
-    menu open. The returned string or object value will be used with 
+    menu open. The returned string or object value will be used with
     <code>setEntry()</code>.
 </dd>
 <dt>tooltip</dt>
@@ -240,8 +246,8 @@ Following a list of available properties per menu entry:
 <dt>uiIcon</dt>
 <dd>
     Type: <code>String</code>, default: ""<br>
-    If defined, an icon is added to the menu entry. For example passing 
-    <code>"ui-icon-copy"</code> will generate this element: 
+    If defined, an icon is added to the menu entry. For example passing
+    <code>"ui-icon-copy"</code> will generate this element:
     <code>&lt;span class='ui-icon ui-icon-copy' /></code>.<br>
     See also <<a href="http://api.jqueryui.com/theming/icons/">Icon Overview</a>.
 </dd>
@@ -313,7 +319,7 @@ Following a list of available methods:
     <br>
     Note: in version 1.x this method </b>
     <br>
-    Note that `title` may contain html markup, so <b>make sure to escape external 
+    Note that `title` may contain html markup, so <b>make sure to escape external
     strings correctly!</b>
 </dd>
 <dt>setIcon(cmd, icon)</dt>
@@ -324,7 +330,7 @@ Following a list of available methods:
 <dd>
     A shortcut for <code>updateEntry(cmd, {title: title})</code>.
     <br>
-    Note that `title` may contain html markup, so <b>make sure to escape external 
+    Note that `title` may contain html markup, so <b>make sure to escape external
     strings correctly!</b>
 </dd>
 <dt>showEntry(cmd, flag)</dt>
@@ -340,7 +346,7 @@ Following a list of available methods:
     Pass `null` values to remove a property.<br>
     Call like <code>$(...).contextmenu("updateEntry", "paste", {title: "Paste 'xxx' to 'yyy'"});</code>.
     <br>
-    Note that `title` may contain html markup, so <b>make sure to escape external 
+    Note that `title` may contain html markup, so <b>make sure to escape external
     strings correctly!</b>
 </dd>
 </dl>
@@ -352,7 +358,7 @@ A few new events are triggered by jquery-contextmenu.
 
 In addition, jquery-contextmenu exposes events from original [jQueryUI menu] plugin
 (`blur`, `create`, `focus`, `select`).<br>
-However, since the `event.target` parameter contains the menu item, we additionally pass the element 
+However, since the `event.target` parameter contains the menu item, we additionally pass the element
 that was right-clicked as `ui.target`.
 
 Events may be handled by passing a handler callback option:
