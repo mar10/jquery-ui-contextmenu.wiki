@@ -376,4 +376,16 @@ $(document).contextmenu2({
 ```
 
 
+### [Howto] Allow Hyphen as Menu Entry Titles
+
+The [jQueryUI menu] converts every title that starts with whitespace or '-'
+to an unselectable separator 
+[see here](https://github.com/jquery/jquery-ui/blob/master/ui/widgets/menu.js#L547).
+
+jquery.ui-contextmenu adapts this behavior.
+
+A [possible hack is shown here](https://github.com/mar10/jquery-ui-contextmenu/pull/137/files) 
+(requires patching this library and globally changing the jQuery UI Menu behavior).
+
+
 [jQueryUI menu]: http://jqueryui.com/menu/
